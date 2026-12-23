@@ -1,14 +1,14 @@
 {
   "spherecord": {
     "hashes": {
-      "aarch64-linux": "sha256-GuUu0sGE6UU6i6sfGS6C38Bz+sCDSjJLwF8rwk7GTpY=",
-      "x86_64-linux": "sha256-D4TdEsN/AcAEZb75IOIZ8yyCuOIrKbqDg6fBi7lwxfk="
+      "aarch64-linux": "sha256-nSC545FsylN+mQ6BnIZNO/HMOMIwufEf3O18JZBGalo=",
+      "x86_64-linux": "sha256-bpswucgVTCxQBcZTqrxxFVXiIFrGLDZU6c7sxOoG4nU="
     },
-    "tag": "v3.5.0",
+    "tag": "v3.5.1",
     "urls": {
-      "aarch64-linux": "https://github.com/Project-Colony/SphereCord/releases/download/v3.5.0/SphereCord-3.5.0-arm64.AppImage",
-      "x86_64-linux": "https://github.com/Project-Colony/SphereCord/releases/download/v3.5.0/SphereCord-3.5.0.AppImage"
+      "aarch64-linux": "https://github.com/Project-Colony/SphereCord/releases/download/v3.5.1/SphereCord-3.5.1-arm64.AppImage",
+      "x86_64-linux": "https://github.com/Project-Colony/SphereCord/releases/download/v3.5.1/SphereCord-3.5.1.AppImage"
     },
-    "version": "3.5.0"
+    "version": "3.5.1"
   }
 }
